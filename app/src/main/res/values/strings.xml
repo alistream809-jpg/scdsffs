@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iOS 26 Animations</string>
+    <string name="service_label">iOS 26 Animations – transition blur</string>
+    <string name="a11y_description">Used only to detect when another app comes to the foreground, so a short blur can be drawn over the transition. It does not read screen content, text or input, and nothing leaves your device.</string>
+</resources>
